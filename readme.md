@@ -10,11 +10,18 @@ This tool will help managers who want to get highest point in FPL, by suggesting
 
 ## Tech Stack
 
-**Client:** NextJs, Mantin, TailwindCSS  
+**Client:** NextJs, MantineUI, TailwindCSS  
 **Server:** Node, Express  
 **Model:** Python, Pandas, scikit-learn, Matplotlib
 
-
+## Web Application Manual
+Assuming enviroment already has intalled NodeJS and Yarn.  
+If Not then install them. [NodeJS](https://nodejs.org/en/download/) [Yarn](https://classic.yarnpkg.com/lang/en/docs/install)  
+```
+> cd ./web-application # moving from root to application folder
+> yarn install  # It will install all the dependencies
+> yarn run dev # It will run the project in localhost:3000
+```
 ## Team  
 **Team Name:** Besi Serious  
 **Project Number:** 21  
