@@ -19,9 +19,10 @@ This tool will help managers who want to get highest point in FPL, by suggesting
 
 *Prerequisites*
 - [NodeJS](https://nodejs.org/en/download/)  
-- [Yarn](https://classic.yarnpkg.com/lang/en/docs/install)  
+- [Yarn](https://classic.yarnpkg.com/lang/en/docs/install)
+
 *Run These Commands*
-  
+
 ```
 > cd ./web-application # moving from root to application folder
 > yarn install  # It will install all the dependencies
