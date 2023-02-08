@@ -18,10 +18,9 @@ This tool will help managers who want to get highest point in FPL, by suggesting
 **Client-side web application**
 
 *Prerequisites*
-- [NodeJS](https://nodejs.org/en/download/)  (enter_version_here)
-- [Yarn](https://classic.yarnpkg.com/lang/en/docs/install)  (enter_version_here)
-- NextJS (enter_version_here)
-*Steps for installation*
+- [NodeJS](https://nodejs.org/en/download/)  
+- [Yarn](https://classic.yarnpkg.com/lang/en/docs/install)  
+*Run These Commands*
   
 ```
 > cd ./web-application # moving from root to application folder
