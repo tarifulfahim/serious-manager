@@ -66,7 +66,7 @@ You can use either [jupyter-notebook](https://jupyter.org/install#jupyter-notebo
 |   04 | Md. Tariful Islam     | 2018331042   | ![ ](https://img.shields.io/badge/Contributed%20To%20The%20Frontend-Frontend-%231FAA59)  ![ ](https://img.shields.io/badge/Timeseries%20Random%20Forest-Model-%2346B2E0)   ![ ](https://img.shields.io/badge/Timeseries%20Data%20Organization-Dataset-%238D3DAF) | [@2018331042](https://www.github.com/2018331042) |
 |   05 | Moksedur Rahman Sohan     | 2018331068   |  ![ ](https://img.shields.io/badge/Cleaned%20The%20Data-Dataset-%238D3DAF) ![ ](https://img.shields.io/badge/Built%20Server-Backend-%23E03B8B) ![ ](https://img.shields.io/badge/Contributed%20to%20and%20Integrate%20the%20Backend-Frontend-%231FAA59)  | [@shikarisohan](https://www.github.com/shikarisohan) |
 
-
-
-
-
+# Acknowledgement
+We would like to express our sincerest gratitude to
+- [Enamul Hasan](https://github.com/enamcse) for providing valuable feedback, support and expertise which helped us navigate to the new challanges.
+- [under-stat](https://understat.com/) a website which provided us different api endpoints to settled up our serious manager with player data.
