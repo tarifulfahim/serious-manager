@@ -31,8 +31,8 @@ This tool will help managers who want to get highest point in FPL, by suggesting
 **Running the model**  
 
 *Prerequisites*
-- [python3](https://www.python.org/downloads/release/python-380/)  (3.8.x)
-You can use either [jupyter-notebook](https://jupyter.org/install#jupyter-notebook) or  [Google Colab](https://colab.research.google.com/) to run the model.
+- [python3](https://www.python.org/downloads/release/python-380/)  (3.8.x)  
+- [jupyter-notebook](https://jupyter.org/install#jupyter-notebook) or  [Google Colab](https://colab.research.google.com/) to run the model.
 
 ```
 > cp ./data/complete_timeseries.csv ./model 
@@ -70,7 +70,7 @@ You can use either [jupyter-notebook](https://jupyter.org/install#jupyter-notebo
 We would like to express our sincerest gratitude to our project supervisor **Enamul Hassan** sir, for providing valuable feedback, support and expertise which helped us navigate to the new challanges.
 - **Enamul Hassan**
 
-  - **Assistant Professor**
+  - **Assistant Professor**, Dept. of CSE, SUST
 
     :arrow_forward:  **Contact:**
 
@@ -84,7 +84,7 @@ We would like to express our sincerest gratitude to our project supervisor **Ena
 
 We would also like to acknowledge a datasource named **Understat**, which helped us to collect crucial datapoints which eventually helped us build the huge dataset of players.
 - **Understat** 
-  - a website which provided us different api endpoints to settled up our serious manager with player data.    
+  - a website which provided us different api endpoints to settled up our serious manager with player data    
   
     :arrow_forward:  **Premier League Data:**
     
